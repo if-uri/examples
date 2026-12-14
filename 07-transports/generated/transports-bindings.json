@@ -1,0 +1,46 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:0e481e216bea4853d03d6e6fd5b8345657f09ab771da69ff6a887d2c1f5bfe1f",
+      "effects": [
+        "read"
+      ],
+      "id": "text://local/echo/run",
+      "kind": "command",
+      "name": "text://local/echo/run",
+      "source_id": "TRANSPORT_BINDINGS",
+      "source_kind": "uri-function",
+      "source_path": "07-transports/registry.bindings.json",
+      "tags": [
+        "example:transports"
+      ],
+      "uri": "uri-function://text://local/echo/run"
+    },
+    {
+      "content_sha256": "sha256:0e481e216bea4853d03d6e6fd5b8345657f09ab771da69ff6a887d2c1f5bfe1f",
+      "effects": [
+        "read"
+      ],
+      "id": "text://local/upper/run",
+      "kind": "command",
+      "name": "text://local/upper/run",
+      "source_id": "TRANSPORT_BINDINGS",
+      "source_kind": "uri-function",
+      "source_path": "07-transports/registry.bindings.json",
+      "tags": [
+        "example:transports"
+      ],
+      "uri": "uri-function://text://local/upper/run"
+    }
+  ],
+  "entry_count": 2,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "TRANSPORTS_BINDINGS_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "07-transports/transports.registry.policy",
+  "spec_sha256": "sha256:04c1e0159df824b1c5d2fba7d6aa07c1eaeb25a291e8e47333c50113941a3e0f",
+  "target_schema": "wellmanifest.mcp/registry/v1",
+  "ttl": null
+}

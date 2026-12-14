@@ -1,0 +1,37 @@
+DOCUMENT EXAMPLES_TRANSPORTS_BINDINGS_REGISTRY
+VERSION 1
+LANGUAGE EN
+MODE STRICT
+PURPOSE "Declarative Policy DSL v1.1 compilation for if-uri/examples 07-transports bindings"
+POLICY "wellmanifest.registry/policy/v1"
+
+SOURCE TRANSPORT_BINDINGS
+  KIND = "uri-function"
+  ADAPTER = "json-entries@v1"
+  COLLECTION_KEY = "bindings"
+  ROOTS = ["07-transports/registry.bindings.json"]
+  SYMLINKS = "forbid"
+  PIN_MODE = "content-sha256"
+END
+
+PROJECTION TRANSPORTS_BINDINGS_V1
+  SCHEMA = "wellmanifest.mcp/registry/v1"
+  FORMAT = "repo-json@1"
+  OUTPUT = "07-transports/generated/transports-bindings.json"
+  ALSO_EMIT = ["toon@1"]
+  HASHES = ["artifactSha256", "semanticSha256"]
+  SORT_BY = ["id"]
+END
+
+RULE TRANS-SEC-001 TYPE FORBIDDEN
+WHEN ENTRY.HAS_SECRET_LITERAL = TRUE OR ENTRY.IS_SYMLINK = TRUE
+FORBID INCLUDE TARGET = TRANSPORTS_BINDINGS_V1
+DO RECORD REASON = "SECRET_OR_SYMLINK_FORBIDDEN"
+
+RULE TRANS-INC-001 TYPE REQUIRED
+WHEN ENTRY.HAS_SECRET_LITERAL = FALSE AND ENTRY.IS_SYMLINK = FALSE AND ENTRY.ID != ""
+DO INCLUDE TARGET = TRANSPORTS_BINDINGS_V1 TAG = "example:transports"
+
+ASSERT UNIQUE(TRANSPORTS_BINDINGS_V1, "id")
+ASSERT COUNT(TRANSPORTS_BINDINGS_V1) >= 1
+ASSERT ALL_HAVE(TRANSPORTS_BINDINGS_V1, ["source_id", "content_sha256", "id", "uri"])
