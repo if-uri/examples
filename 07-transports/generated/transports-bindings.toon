@@ -1,0 +1,4 @@
+# wellmanifest.registry/toon@1 projection=TRANSPORTS_BINDINGS_V1 schema=wellmanifest.mcp/registry/v1
+entries[2]{id,uri,source_kind,effects}:
+  text://local/echo/run,uri-function://text://local/echo/run,uri-function,read
+  text://local/upper/run,uri-function://text://local/upper/run,uri-function,read

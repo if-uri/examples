@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:3a7b638efd17d3808caa524a91a6c1618af4c6b9423fc1a7aaef12596a3667ea",
+  "entryCount": 2,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:fb2e443a694a4bc6e2698e653b9591753dd5707556d2595bd44c263aaba96998",
+      "format": "toon@1",
+      "path": "07-transports/generated/transports-bindings.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "TRANSPORTS_BINDINGS_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:35321bcc5380b3444b4593f828fff8e3f3817b57a6835d568ac903bc9d7c7700",
+  "source": "07-transports/transports.registry.policy",
+  "specSha256": "sha256:04c1e0159df824b1c5d2fba7d6aa07c1eaeb25a291e8e47333c50113941a3e0f",
+  "target": "07-transports/generated/transports-bindings.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.mcp/registry/v1"
+}

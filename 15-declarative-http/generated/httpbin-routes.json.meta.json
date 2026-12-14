@@ -1,0 +1,16 @@
+{
+  "artifactSha256": "sha256:31bcbd1dd3e34a83ffba20616ecd2089d8afea46dcee0d2345c8cc0033286a40",
+  "entryCount": 3,
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "HTTPBIN_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:cd67ec97475307d19cf50ea7159c72d633b7bef858d832816a0aecd0463ea22f",
+  "source": "15-declarative-http/httpbin.registry.policy",
+  "specSha256": "sha256:ba9f4fe41a368939d54238c8142f72e3589ae467224edae7dd8bdb25867ecf88",
+  "target": "15-declarative-http/generated/httpbin-routes.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}
